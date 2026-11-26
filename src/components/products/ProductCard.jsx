@@ -1,14 +1,8 @@
 import Badge from "./Badge";
 
-function ProductCard({
-  name,
-  price,
-  description,
-  image,
-  imageAlt,
-  category,
-  badgeText,
-}) {
+function ProductCard({name, price, description, image, imageAlt, category, badgeText,}
+)
+ {
   return (
     <div className="product-card">
       <div className="image-container">
