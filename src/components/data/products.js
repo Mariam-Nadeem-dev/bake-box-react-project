@@ -1,5 +1,3 @@
-// src/data/products.js
-
 export const products = [
   {
     id: 1,
@@ -7,6 +5,9 @@ export const products = [
     price: 450,
     inStock: true,
     left: 12,
+    image: "/images/brownies.jfif",
+    imageAlt: "Brownies",
+    badgeText: "Best seller",
   },
   {
     id: 2,
@@ -14,6 +15,9 @@ export const products = [
     price: 350,
     inStock: true,
     left: 8,
+    image: "/images/nankhatai.jfif",
+    imageAlt: "Nankhatai",
+    badgeText: "New",
   },
   {
     id: 3,
@@ -21,6 +25,9 @@ export const products = [
     price: 500,
     inStock: false,
     left: 0,
+    image: "/images/rolls.jfif",
+    imageAlt: "Rolls",
+    badgeText: "Out of stock",
   },
   {
     id: 4,
@@ -28,6 +35,9 @@ export const products = [
     price: 400,
     inStock: true,
     left: 2,
+    image: "/images/cupcakes.jpg",
+    imageAlt: "Cupcakes",
+    badgeText: "Best Seller",
   },
   {
     id: 5,
@@ -35,5 +45,8 @@ export const products = [
     price: 300,
     inStock: true,
     left: 20,
+    image: "/images/cookies.jpg",
+    imageAlt: "Cookies",
+    badgeText: "New",
   },
 ];
