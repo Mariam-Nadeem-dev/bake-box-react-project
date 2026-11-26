@@ -29,8 +29,8 @@ function ProductCard({
       </div>
 
       <div className="product-content">
-        <p className="product-category">{category}</p>
-
+        {category && <p className="product-category">{category}</p>}
+  
         <h3>{name}</h3>
 
         <p>{description}</p>

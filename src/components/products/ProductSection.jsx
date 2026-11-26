@@ -10,6 +10,7 @@ function ProductSection() {
         {products.map((product) => (
           <ProductCard
             key={product.id}
+            {...product}
             name={product.name}
             price={product.price}
             image={product.image}
