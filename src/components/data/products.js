@@ -54,4 +54,15 @@ export const products = [
     imageAlt: "Cookies",
     badgeText: "New",
   },
+  {
+    id: 6,
+    name: "Macarons",
+    price: 600,
+    description: "Color-Full sof and crunchy, perfect for a sweet snack.",
+    inStock: true,
+    left: 10,
+    image: "/images/macarons.jfif",
+    imageAlt: "Macarons",
+    badgeText: "New",
+  },
 ];
