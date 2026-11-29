@@ -5,7 +5,7 @@ export const products = [
     price: 450,
     description: "Rich, fudgy brownies with a soft chocolate centre.",
     inStock: true,
-    left: 3,
+    left: 12,
     image: "/images/brownies.jfif",
     imageAlt: "Brownies",
     badgeText: "Best seller",

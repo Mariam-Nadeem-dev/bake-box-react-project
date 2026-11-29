@@ -12,14 +12,16 @@ function ProductCard({
   inStock,
   left,
 }) {
-  // Check product stock status
-  const stockText =
-    inStock && left > 0
-      ? `${left} left in stock`
-      : "Out of stock";
+  // Check whether the product is actually available
+  const available = inStock && left > 0;
+
+  // Show stock information
+  const stockText = available
+    ? `${left} left in stock`
+    : "Out of stock";
 
   return (
-    <div className={`product-card ${inStock ? "available" : "sold-out"}`}>
+    <div className={`product-card ${available ? "available" : "sold-out"}`}>
       <div className="image-container">
         <img
           src={image}
@@ -28,8 +30,8 @@ function ProductCard({
         />
 
         {/* Show only one badge */}
-        {(badgeText || !inStock) && (
-          <Badge text={!inStock ? "Sold out" : badgeText} />
+        {(badgeText || !available) && (
+          <Badge text={!available ? "Sold out" : badgeText} />
         )}
       </div>
 
@@ -45,12 +47,12 @@ function ProductCard({
         <p className="price">Rs {price}</p>
 
         {/* Show current stock information */}
-        <p className={inStock && left > 0 ? "in-stock" : "out-of-stock"}>
+        <p className={available ? "in-stock" : "out-of-stock"}>
           {stockText}
         </p>
 
         {/* Show button according to stock availability */}
-        {inStock ? (
+        {available ? (
           <button className="add-to-box-btn">
             Add to box
           </button>
@@ -61,7 +63,7 @@ function ProductCard({
         )}
 
         {/* Show warning when fewer than 5 items are left */}
-        {inStock && left > 0 && left < 5 && (
+        {available && left < 5 && (
           <p className="low-stock">
             Only {left} left!
           </p>

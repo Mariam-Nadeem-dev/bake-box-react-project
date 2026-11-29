@@ -594,3 +594,17 @@ body {
     font-size: 15px;
   }
 }
+/* Review star styling */
+.review-stars {
+  color: #d49a32;
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin: 8px 0;
+}
+
+/* Average rating */
+.average-rating {
+  color: #7b263a;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
