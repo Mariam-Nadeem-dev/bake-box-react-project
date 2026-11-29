@@ -38,7 +38,7 @@ export const products = [
     price: 400,
     description: "Soft, freshly baked cupcakes topped with sweet frosting.",
     inStock: true,
-    left: 2,
+    left: 3,
     image: "/images/cupcakes.jpg",
     imageAlt: "Cupcakes",
     badgeText: "Best Seller",
