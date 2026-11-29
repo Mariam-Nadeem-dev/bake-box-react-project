@@ -655,3 +655,208 @@ body {
 .cart-summary h3 {
   margin-top: 12px;
 }
+
+
+
+/* Task 7 - Bug Hunt Styling */
+
+.broken-test {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 35px 40px;
+  background: linear-gradient(145deg, #fffaf5, #f8e8df);
+  color: #702536;
+  font-family: Georgia, serif;
+  border: 1px solid #e8c5b8;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(112, 37, 54, 0.12);
+  text-align: center;
+}
+
+/* Menu heading */
+.broken-test h2 {
+  color: #7b263b;
+  font-size: 30px;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #e8c5b8;
+}
+
+/* Product list */
+.broken-test ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Individual products */
+.broken-test li {
+  background-color: #fffdfb;
+  color: #59433f;
+  margin: 12px 0;
+  padding: 13px 18px;
+  border: 1px solid #f0d9cf;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.broken-test li:hover {
+  background-color: #f3ded5;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(112, 37, 54, 0.10);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .broken-test {
+    margin: 25px 15px;
+    padding: 25px 18px;
+  }
+
+  .broken-test h2 {
+    font-size: 25px;
+  }
+}
+
+/* Task 8 - Cafe Drinks Page */
+
+.cafe-drinks {
+  padding: 45px 25px;
+  background: #fff8f1;
+  text-align: center;
+}
+
+.cafe-drinks h2 {
+  color: #7b263b;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.total-drinks {
+  color: #8b6b63;
+  margin-bottom: 12px;
+}
+
+.drinks-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1250px;
+  width: 100%;
+  margin: 30px auto;
+}
+
+.drink-card {
+  position: relative;
+  overflow: hidden;
+  background: #fffdfb;
+  border: 1px solid #ead4ca;
+  border-radius: 16px;
+  padding: 15px 15px 22px;
+  box-shadow: 0 5px 15px rgba(112, 37, 54, 0.08);
+  transition: 0.3s ease;
+}
+
+.drink-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(112, 37, 54, 0.13);
+}
+
+.drink-image-container {
+  width: 100%;
+  height: 175px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.drink-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.popular-badge {
+  display: inline-block;
+  background: #e5f0e4;
+  color: #39734a;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.drink-card h3 {
+  color: #7b263b;
+  margin: 13px 0 8px;
+}
+
+.drink-size {
+  color: #806d67;
+}
+
+.drink-price {
+  color: #7b263b;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.drink-available {
+  color: #39734a;
+  font-weight: bold;
+}
+
+.drink-sold-out {
+  color: #b83245;
+  font-weight: bold;
+}
+
+/* Tablet and smaller laptops */
+@media (max-width: 1100px) {
+  .drinks-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Mobile landscape and tablets */
+@media (max-width: 700px) {
+  .drinks-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 450px) {
+  .cafe-drinks {
+    padding: 30px 15px;
+  }
+
+  .drinks-list {
+    grid-template-columns: 1fr;
+  }
+}
+.add-to-cart-btn {
+  width: 100%;
+  padding: 11px 15px;
+  margin-top: 14px;
+  background: #7b263b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #5e192c;
+}
+
+.add-to-cart-btn:disabled {
+  background: #c9b8b5;
+  cursor: not-allowed;
+}

@@ -43,7 +43,7 @@ function Cart() {
           </div>
         </>
       ) : (
-        <p>Your cart is empty.</p>
+        <p>Your box is empty. Add something yummy!</p>
       )}
     </section>
   );

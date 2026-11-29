@@ -1,0 +1,48 @@
+
+export const drinks = [
+  {
+    id: 1,
+    name: "Iced Coffee",
+    price: 450,
+    size: "Medium",
+    available: true,
+    popular: true,
+    image: "/images/iced-coffee.jpg",
+  },
+  {
+    id: 2,
+    name: "Caramel Latte",
+    price: 550,
+    size: "Large",
+    available: true,
+    popular: false,
+    image: "/images/caramel-latte.jpg",
+  },
+  {
+    id: 3,
+    name: "Chocolate Frappe",
+    price: 600,
+    size: "Large",
+    available: true,
+    popular: true,
+    image: "/images/chocolate-frappe.jpg",
+  },
+  {
+    id: 4,
+    name: "Strawberry Shake",
+    price: 500,
+    size: "Medium",
+    available: false,
+    popular: false,
+    image: "/images/strawberry-shake.jpg",
+  },
+  {
+    id: 5,
+    name: "Mango Smoothie",
+    price: 480,
+    size: "Medium",
+    available: true,
+    popular: false,
+    image: "/images/mango-smoothie.jpg",
+  },
+];
