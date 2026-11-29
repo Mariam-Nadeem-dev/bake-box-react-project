@@ -167,6 +167,60 @@ body {
               box-shadow 0.3s ease;
 }
 
+
+/* Task 4 - Add to box button */
+.add-to-box-btn {
+  background-color: #7b263a;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.add-to-box-btn:hover {
+  background-color: #4a1424;
+  transform: translateY(-2px);
+}
+
+/* Unavailable button */
+.unavailable-btn {
+  background-color: #e0dada;
+  color: #777;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: not-allowed;
+}
+
+/* Low stock warning */
+.low-stock {
+  color: #b7791f;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 7px;
+}
+
+/* Green badge for available products */
+.product-card.available .badge {
+  background: #477653;
+  color: white;
+}
+
+/* Red badge for sold out products */
+.product-card.sold-out .badge {
+  background: #a52a45;
+  color: white;
+}
+
+
 .product-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 18px 38px rgba(74, 20, 36, 0.20);
